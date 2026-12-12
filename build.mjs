@@ -27,7 +27,7 @@ const page = `<!DOCTYPE html>
 *{box-sizing:border-box}
 html,body{height:100%}
 body{margin:0;background:linear-gradient(#f7b23b,#f29a12);color:#1d0f05;font:17px/1.5 Hind,system-ui,sans-serif;display:grid;place-items:center;padding:24px}
-form{width:100%;max-width:380px;background:#fff;border-radius:20px;padding:28px 24px;box-shadow:0 20px 50px #7a3d1240;display:grid;gap:14px}
+form{width:100%;max-width:380px;background:#fff;border-radius:20px;padding:28px 24px;box-shadow:0 12px 32px rgba(0,0,0,.16);display:grid;gap:14px}
 h1{font:400 34px/1.05 "Yatra One",Georgia,serif;margin:0}
 p{margin:0;color:#5b5047}
 input[type=password]{font:inherit;font-size:18px;padding:12px 14px;border:2px solid #ecdfcf;border-radius:12px;width:100%;min-height:48px}
